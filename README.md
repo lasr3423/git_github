@@ -1,4 +1,4 @@
-# 1. git
+# 1. git/github dev test
 로컬 저장소
 
 # 1.1 로컬 저장소 초기화
@@ -46,6 +46,14 @@ git push -u origin main
 
 <br>
 
+
+# 2. git 작업
+
+## 2.1 git 복제
+```bash
+git clone 레포지터리 주소
+```
+<br>
 
 # github
 원격 저장소
